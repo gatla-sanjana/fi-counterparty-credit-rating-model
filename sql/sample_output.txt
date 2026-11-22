@@ -1,0 +1,89 @@
+
+=== Q1. All banks ranked by score (highest score = lowest risk) ===
+                    Bank_Name  Score                   Grade
+                    HDFC Bank   90.0 Grade 1 - Very Low Risk
+               JPMorgan Chase   85.0 Grade 1 - Very Low Risk
+                    Axis Bank   80.0 Grade 1 - Very Low Risk
+                   ICICI Bank   70.0      Grade 2 - Low Risk
+                    Citigroup   65.0      Grade 2 - Low Risk
+Raiffeisen Bank International   65.0      Grade 2 - Low Risk
+                          UBS   65.0      Grade 2 - Low Risk
+                         HSBC   60.0      Grade 2 - Low Risk
+                    UniCredit   55.0      Grade 2 - Low Risk
+                  Erste Group   50.0   Grade 3 - Medium Risk
+                  BNP Paribas   45.0   Grade 3 - Medium Risk
+                     Barclays   45.0   Grade 3 - Medium Risk
+              Banco Santander   40.0   Grade 3 - Medium Risk
+                Deutsche Bank   30.0     Grade 4 - High Risk
+          State Bank of India   30.0     Grade 4 - High Risk
+
+=== Q2. Banks with CET1 below 14% (thinner capital buffer) ===
+          Bank_Name        Country  CET1_Percent
+State Bank of India          India         10.36
+    Banco Santander          Spain         12.80
+        BNP Paribas         France         12.90
+           Barclays United Kingdom         13.60
+          Citigroup  United States         13.60
+      Deutsche Bank        Germany         13.80
+
+=== Q3. Average NPL ratio, CET1 and number of banks by country ===
+       Country  banks  avg_npl_pct  avg_cet1_pct
+       Germany      1         3.20         13.80
+         Spain      1         3.05         12.80
+         Italy      1         2.60         15.90
+       Austria      2         2.35         16.10
+United Kingdom      2         2.25         14.25
+         India      4         1.75         14.46
+        France      1         1.60         12.90
+   Switzerland      1         1.00         14.30
+ United States      2         0.54         14.65
+
+=== Q4. Number of banks in each internal grade ===
+                  Grade  banks
+Grade 1 - Very Low Risk      3
+     Grade 2 - Low Risk      6
+  Grade 3 - Medium Risk      4
+    Grade 4 - High Risk      2
+
+=== Q5. Watchlist: worse-than-average asset quality AND lower-than-average capital ===
+          Bank_Name  NPA_Percent  CET1_Percent
+      Deutsche Bank         3.20         13.80
+    Banco Santander         3.05         12.80
+State Bank of India         2.24         10.36
+           Barclays         2.10         13.60
+
+=== Q6. JOIN: raw inputs next to the final grade ===
+                    Bank_Name        Country  NPA_Percent  CET1_Percent  Score                   Grade
+                    HDFC Bank          India         1.33         17.20   90.0 Grade 1 - Very Low Risk
+               JPMorgan Chase  United States         0.69         15.70   85.0 Grade 1 - Very Low Risk
+                    Axis Bank          India         1.28         14.67   80.0 Grade 1 - Very Low Risk
+                   ICICI Bank          India         2.16         15.60   70.0      Grade 2 - Low Risk
+                    Citigroup  United States         0.39         13.60   65.0      Grade 2 - Low Risk
+Raiffeisen Bank International        Austria         2.10         17.10   65.0      Grade 2 - Low Risk
+                          UBS    Switzerland         1.00         14.30   65.0      Grade 2 - Low Risk
+                         HSBC United Kingdom         2.40         14.90   60.0      Grade 2 - Low Risk
+                    UniCredit          Italy         2.60         15.90   55.0      Grade 2 - Low Risk
+                  Erste Group        Austria         2.60         15.10   50.0   Grade 3 - Medium Risk
+                  BNP Paribas         France         1.60         12.90   45.0   Grade 3 - Medium Risk
+                     Barclays United Kingdom         2.10         13.60   45.0   Grade 3 - Medium Risk
+              Banco Santander          Spain         3.05         12.80   40.0   Grade 3 - Medium Risk
+                Deutsche Bank        Germany         3.20         13.80   30.0     Grade 4 - High Risk
+          State Bank of India          India         2.24         10.36   30.0     Grade 4 - High Risk
+
+=== Q7. Window function: rank of each bank within its own country ===
+       Country                     Bank_Name  Score  rank_in_country
+       Austria Raiffeisen Bank International   65.0                1
+       Austria                   Erste Group   50.0                2
+        France                   BNP Paribas   45.0                1
+       Germany                 Deutsche Bank   30.0                1
+         India                     HDFC Bank   90.0                1
+         India                     Axis Bank   80.0                2
+         India                    ICICI Bank   70.0                3
+         India           State Bank of India   30.0                4
+         Italy                     UniCredit   55.0                1
+         Spain               Banco Santander   40.0                1
+   Switzerland                           UBS   65.0                1
+United Kingdom                          HSBC   60.0                1
+United Kingdom                      Barclays   45.0                2
+ United States                JPMorgan Chase   85.0                1
+ United States                     Citigroup   65.0                2
