@@ -1,0 +1,16 @@
+Bank_Name,Country,Total_Assets_Bn,NPA_Percent,CET1_Percent,Net_Profit_Bn,Reporting_Year,Original_Currency,Metric_Definition,Source_URL,Data_Check
+HDFC Bank,India,460.0,1.33,17.2,7.92,2025,INR (converted to USD),Gross NPA ratio,https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/annual-reports/2024-25/HDFC_Bank_Annual_Report_2024_25-310202.pdf,All 4 inputs verified (FY25 results; INR converted approx.)
+ICICI Bank,India,283.4,2.16,15.6,4.9,2024,INR (converted to USD),Gross NPA ratio,https://www.icici.bank.in/about-us/article/performance-review-quarter-ended-march-31-2024,All 4 inputs verified (FY24 results; INR converted approx.)
+State Bank of India,India,741.0,2.24,10.36,7.32,2024,INR (converted to USD),Gross NPA ratio,https://sbi.bank.in/corporate/SBIAR2324/chairmans-message.html,"All 4 inputs verified (FY24 results, standalone)"
+Axis Bank,India,188.1,1.28,14.67,3.08,2025,INR (converted to USD),Gross NPA ratio,https://www.axis.bank.in/annual-reports/2024-2025/pdf/Axis%20Bank%20IR%2024-25.pdf,All 4 inputs verified (FY25 results; INR converted approx.)
+Deutsche Bank,Germany,1498.0,3.2,13.8,3.78,2024,EUR (converted to USD),Stage 3 loans / gross loans,https://investor-relations.db.com/reports-and-events/annual-reports/,All 4 inputs verified; NPL ratio computed as EUR 15.6bn stage 3 / EUR 485bn loans
+Erste Group,Austria,382.0,2.6,15.1,3.38,2024,EUR (converted to USD),NPL ratio,https://www.erstegroup.com/en/investors/annualreport2024,All 4 inputs verified
+Raiffeisen Bank International,Austria,215.8,2.1,17.1,1.25,2024,EUR (converted to USD),NPE ratio,https://www.rbinternational.com/en/investors/results-reports/annual-reports.html,All 4 inputs verified
+BNP Paribas,France,2921.0,1.6,12.9,12.62,2024,EUR (converted to USD),Doubtful loans / gross outstandings (Stage 3),https://invest.bnpparibas/en/results,All 4 inputs verified
+UBS,Switzerland,1565.0,1.0,14.3,5.09,2024,USD,Credit-impaired lending assets / gross lending assets,https://www.ubs.com/global/en/investor-relations/financial-information/annual-reporting.html,All 4 inputs verified
+HSBC,United Kingdom,3017.0,2.4,14.9,25.0,2024,USD,Stage 3 loans / gross loans,https://www.hsbc.com/investors/results-and-announcements/annual-report,All 4 inputs verified (Stage 3 ratio from an earnings summary of the FY24 results)
+Barclays,United Kingdom,1928.0,2.1,13.6,8.07,2024,GBP (converted to USD),Stage 3 loans / gross loans,https://home.barclays/investor-relations/reports-and-events/annual-reports/,All 4 inputs verified (GBP converted at ~1.27; Stage 3 ratio per Moody credit opinion)
+JPMorgan Chase,United States,4003.0,0.69,15.7,58.5,2024,USD,Nonperforming assets / loans,https://www.jpmorganchase.com/ir/annual-report,"All 4 inputs verified (NPA 9.3bn / loans 1,348bn)"
+Citigroup,United States,2357.0,0.39,13.6,12.7,2024,USD,Non-accrual loans / total loans,https://www.citigroup.com/citi/investor/quarterly/2024/,All 4 inputs verified (non-accrual 2.7bn / loans 694bn)
+Banco Santander,Spain,1984.0,3.05,12.8,13.58,2024,EUR (converted to USD),NPL ratio,https://www.santander.com/en/shareholders-and-investors/financial-and-economic-information/annual-reports,All 4 inputs verified
+UniCredit,Italy,847.0,2.6,15.9,10.48,2024,EUR (converted to USD),Gross NPE ratio,https://www.unicreditgroup.eu/en/investors/financial-reporting.html,All 4 inputs verified
