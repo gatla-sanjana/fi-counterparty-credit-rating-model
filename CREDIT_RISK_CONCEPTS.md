@@ -1,7 +1,5 @@
 # Credit risk concepts used in this project
 
-A one-page note on three ideas behind the scorecard: CAMELS, CET1 and IFRS 9 stages, and how each connects to the model.
-
 ## 1. CAMELS - a framework for judging a bank
 CAMELS is a supervisory rating framework from US bank regulators. Each letter is one area an analyst looks at:
 
@@ -13,8 +11,6 @@ CAMELS is a supervisory rating framework from US bank regulators. Each letter is
 | **E** | Earnings | Is it profitable enough to build capital? |
 | **L** | Liquidity | Can it meet withdrawals and payments when due? |
 | **S** | Sensitivity to market risk | How exposed is it to interest-rate and market moves? (added in 1997) |
-
-Supervisors score each area from 1 (strongest) to 5 (weakest). Credit analysts use the same headings as a checklist when reviewing a bank counterparty.
 
 **In this project:** CET1 covers **C**, the NPL ratio covers **A**, and ROA covers **E**. The model does **not** cover M, L or S, which is a stated limitation and a natural next step (for example, adding a liquidity ratio).
 
@@ -37,7 +33,6 @@ IFRS 9 makes banks recognise **expected credit losses (ECL)** early, based on th
 | **2** | Significant increase in credit risk since the loan was made (for example, 30+ days overdue is a common trigger) | Lifetime expected loss |
 | **3** | Credit-impaired / in default (commonly 90+ days overdue, or unlikely to pay) | Lifetime expected loss |
 
-Stage 3 loans are the closest IFRS 9 match to "non-performing loans".
 
 **Why NPL ratios differ between banks:**
 - European banks often report an NPL / NPE ratio or Stage 3 ratio.
