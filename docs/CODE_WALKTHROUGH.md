@@ -43,19 +43,6 @@ This reads the bank data, then adds ROA (return on assets) = profit divided by a
 | ROA | 1.72% | 4 (at least 1.5) |
 
 Score = 40 x 3/4 + 40 x 4/4 + 20 x 4/4 = 30 + 40 + 20 = **90** -> Grade 1.
-
-## Part 5 - The Excel report
-The second half builds `rating_report.xlsx` with three sheets:
-- **Methodology** holds the cut-offs, weights and grade bands (the blue cells).
-- **Bank Ratings** holds the inputs, plus Excel formulas that calculate ROA, points, score and grade. Because these are real formulas, changing a cut-off on the Methodology sheet updates every grade.
-- **Summary** counts the banks in each grade with `COUNTIF`.
-
-## Exercises (do these before an interview)
-1. **Change a grade cut-off.** In `score_banks.py`, change `GRADE_CUTS = [75, 55, 35]` to `[85, 55, 35]` and run `python score_banks.py`. Axis Bank (score 80) should move from Grade 1 to Grade 2. Change it back afterwards.
-2. **Change the weights.** Try `{"npl": 50, "cap": 30, "roa": 20}`. State Bank of India rises from 30 to 35 and moves to Grade 3, because its weak capital now counts less. Think about why a small change in weights can move a bank across a grade line, and what that says about the model's reliability.
-3. **Add a bank.** Add a new row to `data/banks_data.csv` with a source link, rerun the script, and see where it ranks.
-4. **Explain it aloud.** Without looking, explain in two minutes why asset quality and capital each get 40%.
-
 ## Questions an interviewer might ask
 - Why these three metrics, and what is missing (liquidity, funding, country risk, ownership support)?
 - Why are NPL ratios not perfectly comparable between banks?
