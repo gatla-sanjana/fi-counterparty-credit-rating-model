@@ -43,8 +43,3 @@ This reads the bank data, then adds ROA (return on assets) = profit divided by a
 | ROA | 1.72% | 4 (at least 1.5) |
 
 Score = 40 x 3/4 + 40 x 4/4 + 20 x 4/4 = 30 + 40 + 20 = **90** -> Grade 1.
-## Questions an interviewer might ask
-- Why these three metrics, and what is missing (liquidity, funding, country risk, ownership support)?
-- Why are NPL ratios not perfectly comparable between banks?
-- How would you test whether the grades are sensible (for example, compare with published agency ratings)?
-- How sensitive are the results to your thresholds?
