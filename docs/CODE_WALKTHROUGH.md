@@ -1,10 +1,6 @@
 # Code walkthrough: `score_banks.py`
 
 A plain-language guide to what each part of the script does, with a worked example and exercises.
-
-## The idea in one sentence
-The script gives every bank points for three things (asset quality, capital strength, profitability), adds them into a score out of 100, turns the score into a grade from 1 to 4, and saves the results to an Excel report and a CSV file.
-
 ## Part 1 - Imports
 `pandas` reads and calculates on tables of data. `openpyxl` builds the Excel file. Nothing else is needed.
 
