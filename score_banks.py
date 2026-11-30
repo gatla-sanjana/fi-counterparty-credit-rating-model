@@ -1,18 +1,8 @@
-"""
-FI Counterparty Credit Rating Model
------------------------------------
-Reads data/banks_data.csv, scores each bank with transparent rules and writes:
-  - rating_report.xlsx   (Excel formulas, so every grade can be traced)
-  - data/scored_banks.csv (scores + grades; used by the dashboard project)
-
-Run:  python score_banks.py
-"""
 import pandas as pd
 from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter
 
-# ---------------------------------------------------------------- rules
 # Points 0-4 per metric. Weights add up to 100.
 NPL_UPPER  = [1.0, 1.5, 2.5, 3.5]    # lower is better: <1.0 ->4, <1.5 ->3, <2.5 ->2, <3.5 ->1, else 0
 CAP_LOWER  = [16, 14, 12.5, 11]      # CET1 %, higher is better: >=16 ->4, >=14 ->3, >=12.5 ->2, >=11 ->1, else 0
@@ -37,7 +27,6 @@ df["Grade"] = df.Score.apply(grade)
 df = df.sort_values(["Score", "Bank_Name"], ascending=[False, True]).reset_index(drop=True)
 df.to_csv("data/scored_banks.csv", index=False)
 
-# ---------------------------------------------------------------- excel
 F = "Arial"
 hdr_font = Font(name=F, bold=True, color="FFFFFF")
 hdr_fill = PatternFill("solid", start_color="1F3864")
@@ -90,7 +79,6 @@ ms.column_dimensions["A"].width = 38
 for c in "BCDE": ms.column_dimensions[c].width = 9
 ms.column_dimensions["F"].width = 95
 
-# ---- Bank Ratings sheet
 ws = wb.create_sheet("Bank Ratings", 0)
 heads = ["Bank", "Country", "Reporting year", "NPL metric used", "NPL / NPA (%)", "CET1 ratio (%)",
          "Total assets (USD bn)", "Net profit (USD bn)", "ROA (%)", "NPL pts", "CET1 pts", "ROA pts",
@@ -132,7 +120,6 @@ for j, w in enumerate([30, 15, 10, 38, 11, 11, 13, 12, 9, 8, 9, 8, 11, 26, 60, 6
     ws.column_dimensions[get_column_letter(j)].width = w
 ws.freeze_panes = "B2"
 
-# ---- Summary sheet
 ss = wb.create_sheet("Summary")
 ss["A1"], ss["B1"] = "Internal grade", "Number of banks"
 for c in ("A1", "B1"): ss[c].font, ss[c].fill = hdr_font, hdr_fill
