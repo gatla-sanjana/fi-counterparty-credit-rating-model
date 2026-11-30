@@ -28,11 +28,5 @@ Grade 1: HDFC Bank, JPMorgan Chase, Axis Bank. Grade 2: six banks. Grade 3: four
 - Only three quantitative factors. A real FI credit assessment also considers liquidity and funding, country risk, ownership and government support, business model and governance.
 - Cut-offs and weights are judgement-based, and a small change can move a bank to a different grade.
 - The model has not been back-tested against defaults or compared with published agency ratings.
-
-## Possible next steps
-1. Compare the internal grades with public agency ratings and explain differences.
-2. Test how stable the ranking is when thresholds and weights change.
-3. Add liquidity and country-risk factors.
-
 ## How AI tools were used
 An AI assistant helped with data lookup, drafting the code and structuring the documentation. The scorecard design, the data checks against company reports and the final review were done by me, and I take responsibility for the content.
