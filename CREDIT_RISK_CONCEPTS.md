@@ -46,9 +46,4 @@ Stage 3 loans are the closest IFRS 9 match to "non-performing loans".
 
 **In this project:** this is why the README lists the NPL definition used for each bank and why the model's asset-quality scores are only approximately comparable.
 
-## Be ready to answer
-1. **Why do you use CET1 rather than total capital?** It is the highest-quality loss-absorbing capital and is reported more consistently across jurisdictions.
-2. **What is a Stage 3 loan?** A loan in default or credit-impaired, for which the bank recognises lifetime expected losses.
-3. **Which CAMELS areas does your model cover, and what is missing?** Capital, Asset quality and Earnings are covered. Management, Liquidity and Sensitivity to market risk are not. Liquidity would be the first addition.
 
-*This note is a study summary for a learning project, not regulatory advice.*
