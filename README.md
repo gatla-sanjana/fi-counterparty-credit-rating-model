@@ -1,7 +1,6 @@
 # FI Counterparty Credit Rating Model
 
-An illustrative internal scorecard that grades 15 large banks (India, Europe, UK, US) on asset quality, capital strength and profitability, using public annual-report data. Built to practise financial-institution (FI) credit risk analysis.
-
+An illustrative internal scorecard that grades 15 large banks (India, Europe, UK, US) on asset quality, capital strength and profitability, using public annual-report data. 
 > **Learning project. The grades are an internal, relative scorecard, not official credit ratings (not S&P, Moody's or Fitch).**
 
 ## What it does
@@ -30,7 +29,7 @@ All four scoring inputs (NPL ratio, CET1 ratio, total assets, net profit) for al
 ## Limitations (please read)
 - Small sample of 15 large banks; grades are relative to this sample only.
 - "NPL" definitions differ: Gross NPA (India), NPL, NPE, Stage 3, non-accrual. They are not perfectly comparable.
-- Reporting year differs slightly (HDFC and Axis are FY2025, the rest FY2024). Capital uses CET1 for every bank.
+- Reporting year differs slightly (HDFC and Axis are FY2025, the rest FY2024). 
 - Simple three-factor model with judgement-based thresholds; it has not been back-tested or validated, and results are sensitive to the thresholds chosen.
 
 ## Skills demonstrated
@@ -38,7 +37,7 @@ All four scoring inputs (NPL ratio, CET1 ratio, total assets, net profit) for al
 - **SQL:** 8 queries with aggregation, subqueries, JOIN and a window function (`sql/queries.sql`)
 - **Excel:** formula-driven report with an editable methodology sheet (`rating_report.xlsx`)
 - **Credit-risk analysis:** asset quality, capital and profitability metrics for banks, with documented limitations
-- **AI tools:** used to speed up lookup and drafting; how is described in `docs/METHODOLOGY.md`
+- **AI tools:** Used for research assistance, code drafting and documentation, with independent data verification and final review.
 
 ## Run it
 ```
