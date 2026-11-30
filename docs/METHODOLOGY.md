@@ -6,7 +6,7 @@ This project builds an illustrative internal scorecard that grades 15 large bank
 ## Data
 - 15 banks across India, Europe, the UK and the US, using FY2024 results (HDFC Bank and Axis Bank use FY2025).
 - Inputs: NPL/NPA ratio, CET1 capital ratio, total assets and net profit, taken from each bank's published results. Source links and a verification note for every bank are in `data/banks_data.csv`.
-- Amounts in other currencies are converted to USD approximately. The same rate is used for assets and profit, so return on assets is not affected.
+- CET1 is used for every bank because it is reported on a common basis across jurisdictions, unlike "total capital", which differs by country.
 
 ## Metrics and why
 | Metric | Weight | What it tells us |
