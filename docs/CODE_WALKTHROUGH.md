@@ -1,8 +1,6 @@
 # Code walkthrough: `score_banks.py`
-
-A plain-language guide to what each part of the script does, with a worked example and exercises.
 ## Part 1 - Imports
-`pandas` reads and calculates on tables of data. `openpyxl` builds the Excel file. Nothing else is needed.
+`pandas` reads and calculates on tables of data. `openpyxl` builds the Excel file. 
 
 ## Part 2 - The rules (constants at the top)
 ```python
@@ -15,7 +13,6 @@ GRADE_CUTS = [75, 55, 35]
 - Each list holds four cut-off values. A bank earns 4 points for beating the first cut-off, 3 for the second, 2 for the third, 1 for the fourth and 0 otherwise.
 - The weights say how much each metric counts: 40% asset quality, 40% capital, 20% profitability.
 - The grade cut-offs turn the final score into a grade: 75 or more is Grade 1, 55 or more is Grade 2, 35 or more is Grade 3, otherwise Grade 4.
-- All the judgement lives here. Changing these numbers changes every result.
 
 ## Part 3 - The two helper functions
 `pts_low_is_good(x, cuts)` is for NPL, where a smaller number is better. It walks down the list and returns 4 for the first cut-off that `x` is below, then 3, and so on.
